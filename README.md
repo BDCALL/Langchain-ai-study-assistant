@@ -30,7 +30,7 @@ An AI-powered study assistant built with **LangChain** that uses **Retrieval-Aug
 
 ```bash
 pip install langchain langchain-community langchain-openai langchain-text-splitters faiss-cpu pypdf python-dotenv
-
+```
 ---
 
 ## 🔑 API Key Requirement (IMPORTANT)
